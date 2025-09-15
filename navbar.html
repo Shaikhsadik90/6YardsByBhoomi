@@ -1,0 +1,68 @@
+<!-- Navbar -->
+<nav id="navbar" class="navbar">
+  <div class="nav-left">
+    <div class="nav-logo">
+      <a href="index.html" id="logo1" class="logo"><img src="images/logo.png" alt="6 Yards by Bhoomi" /></a>
+      <a href="index.html" id="logo2" class="logo hidden"><img src="images/logo1.png" alt="6 Yards by Bhoomi" /></a>
+    </div>
+  </div>
+
+  <div class="nav-center">
+    <div class="nav-links">
+      <a class="nav-link" href="#">Home</a>
+      <a class="nav-link" href="#">Featured Products</a>
+      <a class="nav-link" href="About.html">About</a>
+      <a class="nav-link" href="pvt.html">Privacy Policy</a>
+    </div>
+  </div>
+
+  <!-- Cart Button -->
+  <div class="nav-actions">
+    <!-- Fixed cart button - now properly links to cart.html -->
+    <a href="cart.html" class="cart-link" id="cartLink" aria-label="View Shopping Cart" title="View Cart">
+      <div class="cart-btn-content">
+        <!-- SVG cart icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" width="24" height="24">
+          <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14h9.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 21 5H6.21L5.27 3H2v2h2l3.6 7.59-1.35 2.45C6.08 15.37 6.5 16 7.16 16H19v-2H7.42l.75-1.36z"/>
+        </svg>
+        <!-- Cart count indicator -->
+        <span class="cart-count" id="navCartCount">0</span>
+      </div>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <!-- Drawer for mobile navigation -->
+  <div id="drawer" class="drawer">
+    <ul class="drawer-links">
+      <li><a class="drawer-link" href="#">Home</a></li>
+      <li><a class="drawer-link" href="#">Featured Products</a></li>
+      <li><a class="drawer-link" href="#">About</a></li>
+      <li><a class="drawer-link" href="#">Privacy Policy</a></li>
+    </ul>
+  </div>
+
+  <!-- Overlay for drawer -->
+  <div id="overlay" class="overlay"></div>
+
+  <!-- Cart Side Bar -->
+  <div class="cart-sidebar" id="cartSidebar" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Cart</h2>
+      <span class="close-cart" id="closeCart" aria-label="Close Cart" onclick="toggleCart()">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+          <path d="M183.1 137.4C170.6 124.9 150.3 124.9 137.8 137.4C125.3 149.9 125.3 170.2 137.8 182.7L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7L320.5 365.3L457.9 502.6C470.4 515.1 490.7 515.1 503.2 502.6C515.7 490.1 515.7 469.8 503.2 457.3L365.8 320L503.1 182.6C515.6 170.1 515.6 149.8 503.1 137.3C490.6 124.8 470.3 124.8 457.8 137.3L320.5 274.7L183.1 137.4z" />
+        </svg>
+      </span>
+    </div>
+    <hr>
+    <div class="cart-content">
+      <p>Your cart is empty.</p>
+    </div>
+  </div>
+</nav>

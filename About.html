@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6 Yards by Bhoomi</title>
+
+    <link rel="stylesheet" href="About.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="navbar.css">
+
+
+
+
+    <!-- Marquee at the top -->
+    <div id="About">
+        <marquee class="marquee" behavior="scroll" direction="left" scrollamount="5">
+            ✨ Welcome to SixYardsByBhoomi - Embracing Tradition with Elegance ✨
+        </marquee>
+
+
+        <!-- <div id="navbar-container"></div> -->
+        
+
+        <!-- Page Heading -->
+        <div class="page-heading">
+            <h1>✨ About Us ✨</h1>
+            <p>Weaving Stories, Traditions & Elegance</p>
+        </div>
+
+
+        <!-- About Us Section 1 (Left image, Right content) -->
+        <section class="about-section fade-in">
+            <div class="about-container">
+                <div class="about-media slide-left">
+                    <img src="images/Sarii1.png" alt="Handwoven Saree" />
+                </div>
+
+                <div class="about-content slide-right">
+                    <span class="badge">Our Story</span>
+                    <h2>Crafting Traditions Into Timeless Sarees</h2>
+                    <p class="lead">
+                        At <strong>SixYardsByBhoomi</strong>, each saree is more than fabric — it’s a story woven by
+                        artisans who have inherited their craft for generations. From Banarasi brocades to Kanjivaram
+                        silks, we bring authentic weaves directly from the loom to your wardrobe.
+                    </p>
+                    <ul class="about-features">
+                        <li><strong>Authenticity:</strong> 100% handwoven sarees sourced from weaving clusters.</li>
+                        <li><strong>Elegance:</strong> Designs that blend heritage with modern taste.</li>
+                        <li><strong>Trust:</strong> Thousands of women across India drape our sarees with pride.</li>
+                    </ul>
+                    <div class="about-cta">
+                        <a href="#collections" class="btn-primary">Discover Our Sarees</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section 2 (Left content, Right image) -->
+        <section class="about-section alt fade-in">
+            <div class="about-container">
+                <div class="about-content slide-left">
+                    <span class="badge">Our Promise</span>
+                    <h2>Weaving Futures With Every Thread</h2>
+                    <p class="lead">
+                        Beyond fashion, we believe in preserving India’s textile heritage and empowering
+                        artisan communities. Every saree you choose helps sustain livelihoods, support fair wages,
+                        and keep handloom traditions alive.
+                    </p>
+                    <ul class="about-features">
+                        <li><strong>Sustainable:</strong> Natural dyes & eco-conscious processes.</li>
+                        <li><strong>Fair Trade:</strong> Direct partnerships with weaver families.</li>
+                        <li><strong>Heritage:</strong> Each weave carries a legacy of culture and art.</li>
+                    </ul>
+                    <div class="about-cta">
+                        <a href="#contact" class="btn-outline">Get in Touch</a>
+                    </div>
+                </div>
+
+                <div class="about-media slide-right">
+                    <img src="n1.jpg" alt="Indian Saree Weaving" />
+                </div>
+            </div>
+        </section>
+        <!-- Cards Section -->
+        <section class="cards-section fade-in">
+
+            <div class="section-heading">
+                <h2>✨ Our Exclusive Collections ✨</h2>
+                <p>Handpicked sarees that blend heritage, luxury, and timeless beauty.</p>
+            </div>
+
+            <div class="cards-container">
+
+                <!-- Card 1 -->
+                <div class="info-card">
+                    <img src="images/made.avif" alt="Heritage Sarees">
+                    <div class="card-content">
+                        <h3>Heritage Weaves</h3>
+                        <p>
+                            Explore sarees that celebrate India’s cultural richness. Each weave is crafted
+                            with precision and timeless artistry passed down generations.
+                        </p>
+                        <a href="#heritage" class="btn-primary">Explore More</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="info-card">
+                    <img src="images/sarii3.png" alt="Luxury Sarees">
+                    <div class="card-content">
+                        <h3>Luxury Collection</h3>
+                        <p>
+                            Indulge in sarees that blend elegance with modern sophistication — perfect
+                            for weddings, festivities, and grand occasions.
+                        </p>
+                        <a href="#luxury" class="btn-outline">Shop Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section class="featured-products fade-in">
+            <div class="section-heading">
+                <h2>🌸 Upcoming Products 🌸</h2>
+                <p>Explore our handpicked sarees crafted with love & tradition.</p>
+            </div>
+
+            <div class="product-showcase">
+                <div class="details">
+                    <h2 id="title"></h2>
+                    <p id="desc"></p>
+                    <span id="price"></span>
+                    <button class="btn-primary">Add to Cart</button>
+                </div>
+                <div class="image-box">
+                    <img id="productImg" src="" alt="saree">
+                </div>
+            </div>
+        </section>
+
+
+
+    </div>
+
+
+    <div id="footer-container"></div>
+
+    <script>
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-container').innerHTML = data;
+            });
+    </script>
+
+    <script>
+
+        const products = [
+
+            {
+                title: "Banarasi Silk Saree",
+                desc: "This elegant silk saree features a rich golden zari border, adding a royal charm to your look. Crafted with fine weaving and soft texture, it is perfect for weddings, festive occasions, and traditional gatherings. Pair it with matching jewelry to complete the timeless heritage style.",
+                price: "₹2499",
+                img: "n9.jpg"
+            },
+            {
+                title: "Kanjivaram Saree",
+                desc: "This handwoven saree showcases rich traditional patterns intricately crafted by skilled artisans. The soft silk finish gives it a luxurious drape, making it comfortable yet regal. Perfect for weddings, festive celebrations, and cultural events, this saree beautifully blends timeless tradition with modern grace.",
+                price: "₹3999",
+                img: "n10.jpg"            },
+            {
+                title: "Chiffon Saree",
+                desc: "This lightweight chiffon saree is designed for effortless elegance, making it ideal for parties, evening outings, and casual gatherings. Its soft flowy texture ensures a graceful drape, while the subtle sheen adds a touch of charm. Pair it with minimal jewelry for a chic and sophisticated look.",
+                price: "₹1599",
+                img: "n11.jpg"            }
+        ];
+
+        let index = 0;
+
+        function updateProduct() {
+            document.getElementById("title").innerText = products[index].title;
+            document.getElementById("desc").innerText = products[index].desc;
+            document.getElementById("price").innerText = products[index].price;
+            document.getElementById("productImg").src = products[index].img;
+            index = (index + 1) % products.length;
+        }
+
+        setInterval(updateProduct, 2000);
+        updateProduct();
+
+    </script>
+
+
+
+
+
+    </script>
